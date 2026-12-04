@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.svg" width="96" alt="OpenStreamCo logo">
+<img src="https://raw.githubusercontent.com/OpenstreamCo/.github/main/profile/logo.svg" width="96" alt="OpenStreamCo logo">
 
 ### OpenStreamCo
 
